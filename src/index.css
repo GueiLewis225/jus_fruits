@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=Knewave&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inspiration&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Just+Another+Hand&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+.box1 {
+
+background: linear-gradient(8deg,
+#FFF7BB 25%,
+#FFF7BB 82%,
+#F5A710 20%,
+#F5A710 0%
+)
+
+
+
+
+}
+
+.box2 {
+  background: linear-gradient(
+    8deg,
+    #F2B4C8 25%,
+    #F2B4C8 82%,
+    #8D2044 20%,
+    #8D2044 0%
+  );
+}
+
+.box3 {
+  background: linear-gradient(
+    8deg,
+    #E5F5AA 25%,
+    #E5F5AA 82%,
+    #9DC11E 20%,
+    #9DC11E 0%
+  );
+}
+
+.box4 {
+  background: linear-gradient(
+    8deg,
+    #EB9A9B 25%,
+    #EB9A9B 82%,
+    #F14948 20%,
+    #F14948 0%
+  );
+}
+
+
+
+
+
+.scene {
+  perspective: 600px; /* distance du point de vue */
+}
+
+.carte {
+  width: 200px;
+  height: 200px;
+  background: linear-gradient(45deg, #3b82f6, #10b981);
+  transform: rotateY(45deg); /* rotation visible grâce à la perspective */
+  transition: transform 0.6s;
+}
+
+.carte:hover {
+  transform: rotateY(180deg);
+}
+
+
+
+.canette {
+  width: 200px;
+  height: 400px;
+  background-image: url("/juiceOrange.png");
+  background-size: cover;
+  border-radius: 50%;
+  transform-style: preserve-3d;
+  animation: rotation 4s linear infinite;
+  box-shadow: inset -10px 0 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Effet de rotation simulée */
+@keyframes rotation {
+  from {
+    background-position: 0 0;
+  }
+  to {
+    background-position: 100% 0;
+  }
+}
+
+
+
+
+
+
+
+
+
